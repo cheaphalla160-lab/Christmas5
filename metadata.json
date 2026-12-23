@@ -1,0 +1,6 @@
+{
+  "name": "Santa's Word Run",
+  "description": "A cheerful Christmas English vocabulary runner game where students help Santa Claus catch 18 festive items into his stocking and practice reading all 7 words aloud.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
